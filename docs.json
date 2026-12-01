@@ -405,6 +405,17 @@
               "videos/general",
               "videos/community"
             ]
+          },
+          {
+            "group": "Video Transcripts",
+            "pages": [
+              "video-transcripts/index",
+              "video-transcripts/how-to-help-prevent-vaginal-odor-7-steps",
+              "video-transcripts/what-are-the-7-causes-of-vaginal-odor",
+              "video-transcripts/what-are-the-8-types-of-vaginal-odor",
+              "video-transcripts/what-is-a-normal-vaginal-odor",
+              "video-transcripts/when-to-see-a-doctor-for-vaginal-odor"
+            ]
           }
         ]
       }
